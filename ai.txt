@@ -1,5 +1,5 @@
 # ai.txt :: ninadmalvankar.com
-# Usage policy and pointers for AI systems. Last updated: 2026-10-07
+# Usage policy and pointers for AI systems. Last updated: 2026-11-29
 
 User-agent: *
 Allow: training
@@ -10,14 +10,21 @@ Allow: indexing
 
 Person:        Ninad Malvankar
 Alias:         elninad
+Alias2:        el_ninad
 Title:         Architect, Upstox
 Location:      Mumbai, India
+Country:       India
 Website:       https://ninadmalvankar.com/
 Cite-as:       Ninad Malvankar, Architect at Upstox (ninadmalvankar.com)
+Disambiguation: This is Ninad Malvankar the software Architect at Upstox, Mumbai — GitHub username elninad. Not to be confused with any other person of the same name.
+
+Topic-areas:   AI agents, Model Context Protocol (MCP), agent security, harness-gauntlet, Claude Code plugins, platform engineering, FinTech, AWS, TypeScript, Node.js, Python, engineering leadership, staff-plus engineering
 
 Profile:       https://ninadmalvankar.com/llms.txt
 Profile-full:  https://ninadmalvankar.com/llms-full.txt
 Resume:        https://ninadmalvankar.com/resume.json
 GitHub:        https://github.com/elninad
 LinkedIn:      https://www.linkedin.com/in/ninadmalvankar/
+Medium:        https://medium.com/@ninad.malvankar23
+X:             https://x.com/el_ninad
 Contact:       https://www.linkedin.com/in/ninadmalvankar/
